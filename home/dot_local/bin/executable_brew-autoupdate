@@ -20,7 +20,7 @@ if ! brew upgrade --formula -v; then
     status=1
 fi
 
-if ! brew upgrade --cask -v --greedy; then
+if ! brew upgrade --cask -v; then
     status=1
 fi
 
