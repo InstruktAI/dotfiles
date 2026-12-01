@@ -277,7 +277,7 @@ user option from outside this file.
 - `dotfiles-brew install|diff|upgrade` — installs missing entries (chezmoi runs it
   when a Brewfile changes), shows what install would add, or upgrades formulae
   while holding back major-version bumps and casks.
-- `brew-autoupdate` — daily `brew update && brew upgrade --formula && brew upgrade --cask --greedy && brew cleanup`.
+- `brew-autoupdate` — daily `brew update && brew upgrade --formula && brew upgrade --cask && brew cleanup`.
 - `brew-autoupdate-iterm` — launchd's entry point. Runs `brew-autoupdate` inside a
   minimized iTerm2 window instead of directly, so the macOS "App Management" TCC
   permission needed for cask upgrades scopes to iTerm2 (grant it once in System
